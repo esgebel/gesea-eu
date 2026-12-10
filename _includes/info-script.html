@@ -1,0 +1,15 @@
+{%- comment -%} Training Tools: the Vimeo player only loads when the visitor clicks Play. {%- endcomment -%}
+<script>
+(function () {
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest("button[data-vimeo]");
+    if (!b) return;
+    var f = document.createElement("iframe");
+    f.src = "https://player.vimeo.com/video/" + encodeURIComponent(b.getAttribute("data-vimeo")) + "?dnt=1&autoplay=1";
+    f.title = b.getAttribute("aria-label") || "Video";
+    f.allow = "autoplay; fullscreen; picture-in-picture";
+    f.setAttribute("allowfullscreen", "");
+    b.replaceWith(f);
+  });
+})();
+</script>
