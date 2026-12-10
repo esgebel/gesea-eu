@@ -27,9 +27,9 @@ footer:
   copyright: "© 2026 GESEA Educational Programme"
   links:
     - label: Training Tools
-      url: https://gesea.eu/training-tools
+      url: /training-tools/
     - label: Partners
-      url: https://gesea.eu/partners/
+      url: /partners/
     - label: GESEA4EU
       url: /gesea4eu/
     - label: Terms of Use

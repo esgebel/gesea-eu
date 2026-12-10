@@ -1,0 +1,15 @@
+# Partners page (/partners/). Text taken from gesea.eu/partners. Logos are in assets/img/partners/
+title: "Partners"
+subtitle: "Societies, Sponsors and Supporters"
+
+groups:
+  - name: "Societies"
+    text: "Societies that implement GESEA"
+    items:
+      - { name: "European Society for Gynaecological Endoscopy", logo: "/assets/img/partners/esge.webp", url: "https://esge.org/" }
+      - { name: "European Society of Human Reproduction and Embryology", logo: "/assets/img/partners/eshre.webp", url: "https://eshre.eu/" }
+      - { name: "Society for European Robotic Gynaecological Surgery", logo: "/assets/img/partners/sergs.webp", url: "https://sergs.org/" }
+  - name: "Sponsor"
+    text: "Official Sponsor of the GESEA Educational Programme"
+    items:
+      - { name: "KARL STORZ", logo: "/assets/img/partners/karl-storz.webp", url: "https://www.karlstorz.com/" }
