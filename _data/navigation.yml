@@ -33,8 +33,8 @@ footer:
     - label: GESEA4EU
       url: /gesea4eu/
     - label: Terms of Use
-      url: https://gesea.eu/terms-of-use
+      url: /terms-of-use/
     - label: Privacy
-      url: https://gesea.eu/privacy-policy
+      url: /privacy-policy/
     - label: Cookies
       url: https://gesea.eu/cookie-policy
