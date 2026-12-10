@@ -24,7 +24,7 @@ stages:
       - ["PRACTICAL", "LASTT1 · SUTT1 · HYSTT1"]
       - ["WHERE", "An accredited GESEA Diploma Centre or an official GESEA event"]
     links:
-      - ["Level 1 details", "https://gesea.eu/pathways/migs/#level-1"]
+      - ["Level 1 details", "/pathways/migs/#level-1"]
       - ["Level 1 e-learning", "https://academy.esge.org/"]
 
   l2:
@@ -47,7 +47,7 @@ stages:
       - ["PRACTICAL", "LASTT2 · SUTT2 · HYSTT2"]
       - ["WHERE", "An accredited GESEA Diploma Centre, an official GESEA event or the ESGE Annual Congress"]
     links:
-      - ["Level 2 MIGS details", "https://gesea.eu/pathways/migs/#level-2"]
+      - ["Level 2 MIGS details", "/pathways/migs/#level-2"]
       - ["Apply for a bypass", "https://osp.gesea.eu/"]
 
   l2e:
@@ -61,7 +61,7 @@ stages:
       - ["PRACTICAL", "LASTT2 · SUTT2 · HYSTT2"]
       - ["WHERE", "Upcoming GESEA ECRES events"]
     links:
-      - ["Level 2 ECRES details", "https://gesea.eu/pathways/ecres/#level-2"]
+      - ["Level 2 ECRES details", "/pathways/ecres/#level-2"]
       - ["ECRES events", "https://www.eshre.eu/Accreditation-and-Certification/ECRES"]
 
   migs:
@@ -73,7 +73,7 @@ stages:
       - ["COMPETENCE", "Documented surgical clinical practice curriculum covering a maximum period of 5 years"]
       - ["ASSESSMENT", "Five procedures, each scheduled in advance, recorded and submitted within 48 hours for expert review"]
     links:
-      - ["MIGS Diploma details", "https://gesea.eu/pathways/migs/#diploma"]
+      - ["MIGS Diploma details", "/pathways/migs/#diploma"]
       - ["Apply via ESGE", "https://esge.org/education/migs-diploma"]
 
   ecres:
@@ -85,7 +85,7 @@ stages:
       - ["COMPETENCE", "Documented surgical clinical practice curriculum covering a maximum period of 5 years"]
       - ["ASSESSMENT", "Five procedures, each scheduled in advance, recorded and submitted within 48 hours for expert review"]
     links:
-      - ["ECRES Diploma details", "https://gesea.eu/pathways/ecres/#diploma"]
+      - ["ECRES Diploma details", "/pathways/ecres/#diploma"]
       - ["Apply via ESHRE", "https://www.eshre.eu/Accreditation-and-Certification/ECRES"]
 
   robc:
@@ -98,7 +98,7 @@ stages:
       - ["THEORY", "TESTT2: 25 multiple-choice questions"]
       - ["PRACTICAL", "Robotic skills exercises (SSRT)"]
     links:
-      - ["Robotics pathway", "https://gesea.eu/pathways/robotics/"]
+      - ["Robotics pathway", "/pathways/robotics/"]
 
   robd:
     kicker: "OPTIONAL · SURGICAL SKILLS ASSESSMENT DIPLOMA"
@@ -107,7 +107,7 @@ stages:
     facts:
       - ["PREREQUISITES", "GESEA Robotics Certificate · ESGE membership"]
     links:
-      - ["Robotics pathway", "https://gesea.eu/pathways/robotics/"]
+      - ["Robotics pathway", "/pathways/robotics/"]
 
   expM:
     kicker: "EXPERT LEVEL · MIGS TRACK"
@@ -117,8 +117,8 @@ stages:
       - ["DISCIPLINES", "Oncology · Urogynaecology · Neuropelveology · Endometriosis · Hysteroscopy"]
     note: "Content placeholder: Expert Level requirements and assessment format to be confirmed with the GESEA team."
     links:
-      - ["Oncology", "https://gesea.eu/pathways/gesea-migs-oncology/"]
-      - ["Urogynaecology", "https://gesea.eu/pathways/gesea-migs-urogynaecology/"]
+      - ["Oncology", "/pathways/gesea-migs-oncology/"]
+      - ["Urogynaecology", "/pathways/gesea-migs-urogynaecology/"]
 
   expE:
     kicker: "EXPERT LEVEL · ECRES TRACK"
@@ -128,17 +128,17 @@ stages:
       - ["DISCIPLINES", "Endometriosis · Hysteroscopy · Reproductive surgeon"]
     note: "Content placeholder: Expert Level requirements and assessment format to be confirmed with the GESEA team."
     links:
-      - ["ECRES pathway", "https://gesea.eu/pathways/ecres/"]
+      - ["ECRES pathway", "/pathways/ecres/"]
 
 # The six Expert Level disciplines, top to bottom in the diagram.
 # track: migs | ecres | both
 disciplines:
   - name: "Oncology"
     track: migs
-    link: "https://gesea.eu/pathways/gesea-migs-oncology/"
+    link: "/pathways/gesea-migs-oncology/"
   - name: "Urogynaecology"
     track: migs
-    link: "https://gesea.eu/pathways/gesea-migs-urogynaecology/"
+    link: "/pathways/gesea-migs-urogynaecology/"
   - name: "Neuropelveology"
     track: migs
   - name: "Endometriosis"

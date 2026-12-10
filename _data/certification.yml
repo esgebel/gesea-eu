@@ -13,7 +13,7 @@ programmes:
       - ["ISSUED BY", "ESGE"]
       - ["REQUIRES", "Level 2 MIGS Certificate · ESGE membership"]
     links:
-      - ["Explore MIGS", "https://gesea.eu/pathways/migs/"]
+      - ["Explore MIGS", "/pathways/migs/"]
       - ["Apply for the diploma", "https://esge.org/education/migs-diploma"]
 
   - name: "GESEA ECRES"
@@ -23,7 +23,7 @@ programmes:
       - ["ISSUED BY", "ESHRE"]
       - ["REQUIRES", "Level 2 ECRES Certificate · ESHRE membership"]
     links:
-      - ["Explore ECRES", "https://gesea.eu/pathways/ecres/"]
+      - ["Explore ECRES", "/pathways/ecres/"]
       - ["Apply via ESHRE", "https://www.eshre.eu/Accreditation-and-Certification/ECRES"]
 
   - name: "GESEA ROBOTICS"
@@ -34,7 +34,7 @@ programmes:
       - ["CERTIFICATE", "TESTT2 (25 questions) · SSRT"]
       - ["DIPLOMA", "Under development"]
     links:
-      - ["Explore Robotics", "https://gesea.eu/pathways/robotics/"]
+      - ["Explore Robotics", "/pathways/robotics/"]
 
   - name: "EXPERT LEVEL"
     text: "Advanced specialisation after the MIGS or ECRES diploma. The MIGS track opens Oncology, Urogynaecology, Neuropelveology, Endometriosis and Hysteroscopy. The ECRES track opens Endometriosis, Hysteroscopy and Reproductive surgeon."
@@ -43,5 +43,5 @@ programmes:
       - ["DISCIPLINES", "Six in total, by track"]
       - ["REQUIRES", "placeholder"]
     links:
-      - ["Oncology", "https://gesea.eu/pathways/gesea-migs-oncology/"]
-      - ["Urogynaecology", "https://gesea.eu/pathways/gesea-migs-urogynaecology/"]
+      - ["Oncology", "/pathways/gesea-migs-oncology/"]
+      - ["Urogynaecology", "/pathways/gesea-migs-urogynaecology/"]
