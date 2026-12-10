@@ -1,5 +1,5 @@
 # GESEA Training Tools pages (/training-tools/ and one page per tool).
-# Text taken from gesea.eu/training-tools. Images are in assets/img/training-tools/
+# Text taken from gesea.eu/training-tools. Images are in assets/img/ (training-tools-*.webp)
 # Each exercise can have: name, level, aim, steps (list), text (paragraphs), note, video (Vimeo id).
 
 title: "GESEA Training Tools"
@@ -29,7 +29,7 @@ tools:
   lastt:
     name: "LASTT"
     full: "Laparoscopic Skills Training and Testing method"
-    image: "/assets/img/training-tools/lastt-training-package.webp"
+    image: "/assets/img/training-tools-lastt.webp"
     image_alt: "LASTT Training Package"
     package_label: "LASTT Training Package"
     package_url: "https://id-trust-medical.eu/training-tools/laparoscopy/lastt-training-package/"
@@ -69,7 +69,7 @@ tools:
   sutt:
     name: "SUTT"
     full: "Suturing and knot tying Training and Testing method"
-    image: "/assets/img/training-tools/sutt-training-package.webp"
+    image: "/assets/img/training-tools-sutt.webp"
     image_alt: "SUTT Training Package"
     package_label: "SUTT Training Package"
     package_url: "https://id-trust-medical.eu/training-tools/laparoscopy/sutt-training-package/"
@@ -108,7 +108,7 @@ tools:
   hystt:
     name: "HYSTT"
     full: "Hysteroscopic Skills Training and Testing method"
-    image: "/assets/img/training-tools/hystt-training-package.webp"
+    image: "/assets/img/training-tools-hystt.webp"
     image_alt: "HYSTT Training Package"
     package_label: "HYSTT Training Package"
     package_url: "https://id-trust-medical.eu/training-tools/hysteroscopy/hystt-training-package/"
