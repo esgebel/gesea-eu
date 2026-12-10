@@ -7,7 +7,7 @@ subtitle: "Pathway of becoming an accredited GESEA Training Centre"
 permalink: /centres/become-a-centre/
 description: "How a training centre becomes an accredited GESEA Training Centre."
 css: centres
-extra_css: [pathways, pathway-detail, gesea4eu, info]
+extra_css: [pathways, pathway-detail, gesea4eu]
 scripts: [pathways]
 scripts_cdn: []
 nav_active: /centres/
@@ -32,7 +32,7 @@ brochure_url: "https://gesea.eu/wp-content/uploads/2026/09/ESGE_GESEA-Training-C
 
 <section class="pw-sec"><div class="wrap">
   <div class="if-brochure rv">
-    <a href="{{ page.brochure_url }}" target="_blank" rel="noopener" class="if-cover"><img src="{{ '/assets/img/centres-info/training-centre-brochure-cover.webp' | relative_url }}" alt="Cover of the brochure Becoming an accredited GESEA Training Centre in Gynaecological Endoscopy"></a>
+    <a href="{{ page.brochure_url }}" target="_blank" rel="noopener" class="if-cover"><img src="{{ '/assets/img/gesea-training-centre-brochure.webp' | relative_url }}" alt="Cover of the brochure Becoming an accredited GESEA Training Centre in Gynaecological Endoscopy"></a>
     <div>
       <h2>The full explanation</h2>
       <p>For a full explanation, please consult our <b>Becoming an accredited GESEA Training Centre in Gynaecological Endoscopy</b> brochure.</p>
