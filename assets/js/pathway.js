@@ -49,12 +49,14 @@ const STEPS=[
 
 
 /* turn the YAML text into the shape the diagram code uses */
-const toLinks=a=>(a||[]).map(x=>({t:esc(x[0]),h:x[1]}));
+const BASE=((window.GESEA_SITE||{}).base||'').replace(/\/$/,'');
+const toLinks=a=>(a||[]).map(x=>({t:esc(x[0]),h:x[1].charAt(0)==='/'?BASE+x[1]:x[1]}));
+const lnk=l=>`<a class="tlink" href="${l.h}"${/^https?:/.test(l.h)?' target="_blank" rel="noopener"':''}>${l.t} <span class="ar">→</span></a>`;
 const INFO={};
 Object.keys(PD.stages).forEach(k=>{const s=PD.stages[k];INFO[k]={k:esc(s.kicker),t:esc(s.title),p:esc(s.text),rows:(s.facts||[]).map(f=>[esc(f[0]),esc(f[1])]),note:s.note||null,chips:s.options||[],links:toLinks(s.links)}});
 const TRK={migs:'MIGS TRACK',ecres:'ECRES TRACK',mix:'MIGS AND ECRES TRACKS'};
 PD.disciplines.forEach((d,i)=>{INFO['x'+i]={k:'EXPERT LEVEL · '+TRK[DISC_TRACK[i]],t:esc(d.name),p:esc(PD.discipline_text),rows:[],
-  note:d.link?null:PD.discipline_missing_note,chips:[],links:d.link?[{t:esc(d.name)+' programme',h:d.link}]:[]}});
+  note:d.link?null:PD.discipline_missing_note,chips:[],links:d.link?toLinks([[d.name+' programme',d.link]]):[]}});
 const STEPTEXT=PD.steps.map(s=>({k:esc(s.kicker),t:esc(s.title),p:esc(s.text),chips:s.options||[]}));
 /* relations: ancestors + descendants */
 function related(id){
@@ -153,7 +155,7 @@ function panelHTML(o,isNode){
   if(o.rows&&o.rows.length) h+='<dl>'+o.rows.map(r=>`<div><dt>${r[0]}</dt><dd>${r[1]}</dd></div>`).join('')+'</dl>';
   if(o.note) h+=`<span class="placeholder-note">${esc(o.note)}</span>`;
   if(o.chips&&o.chips.length) h+='<div class="chips">'+o.chips.map(c=>`<button data-open="${c}">${INFO[c].t} →</button>`).join('')+'</div>';
-  if(o.links&&o.links.length) h+='<div class="links">'+o.links.map(l=>`<a class="tlink" href="${l.h}" target="_blank" rel="noopener">${l.t} <span class="ar">→</span></a>`).join('')+'</div>';
+  if(o.links&&o.links.length) h+='<div class="links">'+o.links.map(l=>lnk(l)).join('')+'</div>';
   if(isNode) h+='<button class="back" data-back="1">← Back to stage</button>';
   return h;
 }
@@ -202,7 +204,7 @@ if(G){
           <p>${inf.p}</p>
           ${inf.rows.length?'<dl>'+inf.rows.map(r=>`<div><dt>${r[0]}</dt><dd>${r[1]}</dd></div>`).join('')+'</dl>':''}
           ${inf.note?`<span class="placeholder-note">${inf.note}</span>`:''}
-          ${inf.links.map(l=>`<a class="tlink" href="${l.h}" target="_blank" rel="noopener">${l.t} <span class="ar">→</span></a>`).join('')}
+          ${inf.links.map(l=>lnk(l)).join('')}
         </div></div></div></div>`;
     });
     items.innerHTML=h;
