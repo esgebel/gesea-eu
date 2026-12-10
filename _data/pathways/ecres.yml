@@ -52,12 +52,12 @@ sections:
       - title: "Knowledge Acquisition"
         text: "Sign up for the [GESEA Level 1 e-learning](https://academy.esge.org/) on ESGE Academy and complete the theoretical tutorials and quizzes of level 1. You will be awarded with a certificate of completion."
       - title: "Practical Skill Training"
-        text: "Develop your practical skills by exercising with the [GESEA Training Tools](https://gesea.eu/training-tools) at your centre, in one of the [Accredited GESEA Training or Diploma Centres](/centres/), or during [upcoming GESEA ECRES Events](https://www.eshre.eu/Accreditation-and-Certification/ECRES) and other national congresses where GESEA is present."
+        text: "Develop your practical skills by exercising with the [GESEA Training Tools](/training-tools/) at your centre, in one of the [Accredited GESEA Training or Diploma Centres](/centres/), or during [upcoming GESEA ECRES Events](https://www.eshre.eu/Accreditation-and-Certification/ECRES) and other national congresses where GESEA is present."
       - title: "Certification"
         text: "Take the GESEA Level 1 exam at an accredited GESEA Diploma Centre or during an official GESEA Event. The certification session consists of:"
         exam:
           - "a theoretical exam, TESTT1\\*, which contains 50 multiple choice questions on instrumentation, OR organisation, anatomy, different endoscopic techniques and complication management"
-          - "three practical exams, [LASTT1](https://gesea.eu/training-tools/lastt/), [SUTT1](https://gesea.eu/training-tools/sutt/) and [HYSTT1.](https://gesea.eu/training-tools/hystt/)"
+          - "three practical exams, [LASTT1](/training-tools/lastt/), [SUTT1](/training-tools/sutt/) and [HYSTT1.](/training-tools/hystt/)"
         note: "**Please be aware that not all of the multiple choice questions in TESTT1 are included in the content of the preparatory tutorials on ESGE Academy. TESTT1 also contains additional questions in line with the expected knowledge level for surgeons participating in Level 1 of the GESEA Educational Programme."
 
   - id: level-2
@@ -82,12 +82,12 @@ sections:
       - title: "Knowledge Acquisition"
         text: "Complete the theoretical tutorials and quizzes of [GESEA Level 2 ECRES e-learning](https://academy.esge.org/) on ESGE Academy and the robot-specific e-learning module."
       - title: "Practical Skill Training"
-        text: "Develop your practical skills by exercising with the [GESEA Training Tools](https://gesea.eu/training-tools) at your centre, in one of the [Accredited GESEA Training or Diploma Centres](/centres/), or during [upcoming GESEA ECRES Events](https://www.eshre.eu/Accreditation-and-Certification/ECRES) and other national congresses where GESEA is present."
+        text: "Develop your practical skills by exercising with the [GESEA Training Tools](/training-tools/) at your centre, in one of the [Accredited GESEA Training or Diploma Centres](/centres/), or during [upcoming GESEA ECRES Events](https://www.eshre.eu/Accreditation-and-Certification/ECRES) and other national congresses where GESEA is present."
       - title: "Certification"
         text: "Take the GESEA Level 2 ECRES exam during the [upcoming GESEA ECRES Events](https://www.eshre.eu/Accreditation-and-Certification/ECRES). The certification session consists of"
         exam:
           - "a theoretical exam, TESTT2, which contains 50 multiple choice questions on reproductive endoscopic surgery, and"
-          - "three practical exams, [LASTT2](https://gesea.eu/training-tools/lastt/), [SUTT2](https://gesea.eu/training-tools/sutt/) and [HYSTT2](https://gesea.eu/training-tools/hystt/)."
+          - "three practical exams, [LASTT2](/training-tools/lastt/), [SUTT2](/training-tools/sutt/) and [HYSTT2](/training-tools/hystt/)."
         note: "*Please be aware that not all of the multiple choice questions in TESTT2 are included in the content of the preparatory tutorials on ESGE Academy. TESTT2 also contains additional questions in line with the expected knowledge level for surgeons participating in Level 2 of the GESEA Educational Programme."
 
   - id: diploma
@@ -103,7 +103,7 @@ sections:
           text: "You are a member of the [ESHRE](https://www.eshre.eu/Accreditation-and-Certification/ECRES). If you are not yet, [become a member](https://www.eshre.eu/Membership) now."
         - title: "Laparoscopic and Hysteroscopic procedures"
           text: |
-            [Mandatory and Optional Laparoscopic and Hysteroscopic Procedure](https://gesea.eu/wp-content/uploads/2023/06/ECRES-GESEA-LEVEL-2-DIPLOMA-APPLICATION-FORM-and-surgical-clinical-practice-curriculum.pdf)
+            [Mandatory and Optional Laparoscopic and Hysteroscopic Procedure](/assets/ECRES-GESEA-LEVEL-2-DIPLOMA-APPLICATION-FORM-and-surgical-clinical-practice-curriculum.pdf)
 
             [*Apply here for GESEA ECRES diploma*](https://www.eshre.eu/Accreditation-and-Certification/ECRES)
     steps:

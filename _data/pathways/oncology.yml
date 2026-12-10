@@ -58,7 +58,7 @@ steps:
 
   - title: "Apply for an Observership"
     text: |
-      [Apply for an Observership](https://www.esge.org/gesea-expert-level-3-oncology-diploma-apply-for-observership/) at an [accredited ESGO centre](https://gesea.eu/wp-content/uploads/2025/05/Training-cetres_GESEA_2025.pdf)
+      [Apply for an Observership](https://www.esge.org/gesea-expert-level-3-oncology-diploma-apply-for-observership/) at an [accredited ESGO centre](/assets/Training-cetres_GESEA_2025.pdf)
 
       - Period of attachment 4 weeks (within one year) and minimum one week per centre
       - For applicant working in an existing centre, 2 weeks must be in a different centre*
@@ -70,10 +70,10 @@ steps:
     text: |
       [Submit the schedule](https://www.esge.org/gesea-expert-level-3-oncology-diploma-schedule-a-procedure/) of the following procedures:
 
-      - [Paraaortic lymphadenectomy in MIS](https://gesea.eu/wp-content/uploads/2025/04/Assessment-of-para-aortic-and-pelvic-lymphadenectomy-in-12-steps_1.pdf)
-      - [Sentinel lymph node mapping](https://gesea.eu/wp-content/uploads/2025/04/SLN-mapping_1.pdf)
-      - [Infra Colic Omentectomy Technique](https://gesea.eu/wp-content/uploads/2025/04/Infra-Colic-Omentectomy_1.pdf)
-      - [Lateral Pelvic Spaces Approach in MIS](https://gesea.eu/wp-content/uploads/2025/04/Lateral-pelvic-spaces_1.pdf)
+      - [Paraaortic lymphadenectomy in MIS](/assets/Assessment-of-para-aortic-and-pelvic-lymphadenectomy-in-12-steps_1.pdf)
+      - [Sentinel lymph node mapping](/assets/SLN-mapping_1.pdf)
+      - [Infra Colic Omentectomy Technique](/assets/Infra-Colic-Omentectomy_1.pdf)
+      - [Lateral Pelvic Spaces Approach in MIS](/assets/Lateral-pelvic-spaces_1.pdf)
 
       Stating the date when you will perform the actual procedure, you cannot use existing recorded video material.
     button: { label: "Submit your video procedures here", url: "https://www.esge.org/gesea-expert-level-oncology-diploma-submit-video-procedure/" }

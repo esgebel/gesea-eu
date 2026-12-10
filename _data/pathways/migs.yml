@@ -55,12 +55,12 @@ sections:
       - title: "Knowledge Acquisition"
         text: "Sign up for the [GESEA Level 1 e-learning](https://academy.esge.org/) on ESGE Academy and complete the theoretical tutorials and quizzes of level 1. You will be awarded with a certificate of completion."
       - title: "Practical Skill Training"
-        text: "Develop your practical skills by exercising with the [GESEA Training Tools](https://gesea.eu/training-tools) at your centre, in one of the [Accredited GESEA Training or Diploma Centres,](/centres/) or during the [ESGE Annual Congress](https://esge.org/congress) and other national congresses where GESEA is present."
+        text: "Develop your practical skills by exercising with the [GESEA Training Tools](/training-tools/) at your centre, in one of the [Accredited GESEA Training or Diploma Centres,](/centres/) or during the [ESGE Annual Congress](https://esge.org/congress) and other national congresses where GESEA is present."
       - title: "Certification"
         text: "Take the GESEA Level 1 exam at an accredited GESEA Diploma Centre or during an official GESEA Event. The certification session consists of:"
         exam:
           - "a theoretical exam, TESTT1\\*, which contains 50 multiple choice questions on instrumentation, OR organisation, anatomy, different endoscopic techniques and complication management"
-          - "three practical exams, [LASTT1](https://gesea.eu/training-tools/lastt/), [SUTT1](https://gesea.eu/training-tools/sutt/) and [HYSTT1](https://gesea.eu/training-tools/hystt/)."
+          - "three practical exams, [LASTT1](/training-tools/lastt/), [SUTT1](/training-tools/sutt/) and [HYSTT1](/training-tools/hystt/)."
         note: "**Please be aware that not all of the multiple choice questions in TESTT1 are included in the content of the preparatory tutorials on ESGE Academy. TESTT1 also contains additional questions in line with the expected knowledge level for surgeons participating in Level 1 of the GESEA Educational Programme."
 
   - id: level-2
@@ -115,12 +115,12 @@ sections:
       - title: "Knowledge Acquisition"
         text: "Complete the theoretical tutorials and quizzes of [GESEA Level 2 MIGS e-learning](https://academy.esge.org/) on ESGE Academy."
       - title: "Practical Skill Training"
-        text: "Develop your practical skills by exercising with the [GESEA Training Tools](https://gesea.eu/training-tools) at your centre, in one of the [GESEA Training or Diploma Centres,](/centres/) or during the [ESGE Annual Congress](https://esge.org/congress) and other national congresses where GESEA is present."
+        text: "Develop your practical skills by exercising with the [GESEA Training Tools](/training-tools/) at your centre, in one of the [GESEA Training or Diploma Centres,](/centres/) or during the [ESGE Annual Congress](https://esge.org/congress) and other national congresses where GESEA is present."
       - title: "Certification"
         text: "Take the GESEA Level 2 MIGS exam at an accredited [GESEA Diploma Centre](/centres/) or during an official GESEA Event or at the [ESGE Annual congress.](https://esge.org/congress) The certification session consists of:"
         exam:
           - "a theoretical exam, TESTT2\\*, which contains 50 multiple choice questions on instrumentation, OR organisation, anatomy, different endoscopic techniques and complication management"
-          - "three practical exams, [LASTT2](https://gesea.eu/training-tools/lastt/), [SUTT2](https://gesea.eu/training-tools/sutt/) and [HYSTT2](https://gesea.eu/training-tools/hystt/)."
+          - "three practical exams, [LASTT2](/training-tools/lastt/), [SUTT2](/training-tools/sutt/) and [HYSTT2](/training-tools/hystt/)."
         note: "**Please be aware that not all of the multiple choice questions in TESTT2 are included in the content of the preparatory tutorials on ESGE Academy. TESTT2 also contains additional questions in line with the expected knowledge level for surgeons participating in Level 2 of the GESEA Educational Programme."
 
   - id: diploma
@@ -140,7 +140,7 @@ sections:
         text: |
           You have to acquire the necessary surgical competence both in laparoscopy and in hysteroscopy.
 
-          You must provide your [documented testimony of surgical clinical practice curriculum](https://gesea.eu/wp-content/uploads/2025/06/CRITERIA-LEVEL-2-DIPLOMA-ESGE-MIGS_2020-1.pdf) a maximum period of 5 years together with supporting documentation to [info@esge.org.](mailto:info@esge.org)
+          You must provide your [documented testimony of surgical clinical practice curriculum](/assets/CRITERIA-LEVEL-2-DIPLOMA-ESGE-MIGS_2020-1.pdf) a maximum period of 5 years together with supporting documentation to [info@esge.org.](mailto:info@esge.org)
       - text: "The next step is to [submit the schedule](https://www.esge.org/schedule-a-procedure/) of your first procedure stating the date when you will perform the actual procedure, you cannot use existing recorded video material. There are five different procedures to schedule with a total cost of 500 euro. As soon as you have scheduled your first procedure, you have entered the MIGS Diploma programme."
       - text: |
           After you have performed a procedure, you have 48 hours to [submit the video](https://www.esge.org/submit-a-video/) of the procedure through the GESEA Diploma Video submission system and the report of the anaesthesiologist to diploma@esge.org. For each procedure, you have to make a separate submission.

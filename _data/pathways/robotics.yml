@@ -57,7 +57,7 @@ sections:
             - |
               Or Bypass directly to **GESEA Robotics Certification** if you meet this criteria:
 
-              - Must provide a proof of performance of [100 x Laparoscopic and 50 Hysteroscopic surgeries as first surgeon](https://gesea.eu/wp-content/uploads/2025/06/BYPASS-To-GESEA-Robotics_LASTTHYSTT-Procedure.pdf)
+              - Must provide a proof of performance of [100 x Laparoscopic and 50 Hysteroscopic surgeries as first surgeon](/assets/BYPASS-To-GESEA-Robotics_LASTTHYSTT-Procedure.pdf)
               - Must provide a letter signed by head of department, confirming 5 years of experience since graduation
               - Must provide proof of attendance at a recognised suturing workshop
               - Must provide proof of attendance at 5 recognised congresses
@@ -68,7 +68,7 @@ sections:
       - title: "Knowledge Acquisition"
         text: "Complete the theoretical tutorials and quizzes of [GESEA Level 2 MIGS/ECRES e-learning](https://academy.esge.org/) on ESGE Academy and [the GESEA Robotics e-Learning module.](https://academy.esge.org/p/esge-academy-membership-content)"
       - title: "Practical Skill Training"
-        text: "Develop your practical skills by exercising with the [GESEA Training Tools](https://gesea.eu/training-tools) at your centre, in one of the [Accredited GESEA Training or Diploma Centres,](/centres/) or during the [ESGE Annual Congress](https://esge.org/congress/) and other national congresses where GESEA is present."
+        text: "Develop your practical skills by exercising with the [GESEA Training Tools](/training-tools/) at your centre, in one of the [Accredited GESEA Training or Diploma Centres,](/centres/) or during the [ESGE Annual Congress](https://esge.org/congress/) and other national congresses where GESEA is present."
       - title: "Certification"
         text: "Take the GESEA Robotics exam at an accredited GESEA Diploma Centre or during an official GESEA Event. The certification session consists of"
         exam:
