@@ -84,7 +84,7 @@ assessment:
       text: "Practise with the GESEA Training Tools at your own centre, at an accredited GESEA Training or Diploma Centre, or at congresses where GESEA is present. Practical exams test laparoscopy, suturing and hysteroscopy, with robotic skills exercises for the Robotics pathway."
       tags: ["LASTT", "SUTT", "HYSTT", "SSRT"]
       link_label: "GESEA Training Tools"
-      link_url: "https://gesea.eu/training-tools"
+      link_url: "/training-tools/"
     - number: "STEP 3"
       title: "Competence, reviewed by experts"
       text: "At diploma stage, surgical skills are evaluated through standardised laparoscopic and hysteroscopic procedures. Each is scheduled in advance, recorded and submitted for expert review."
@@ -108,7 +108,7 @@ centres:
     - label: "Find training & certification sessions"
       url: "https://esge.org/events/"
     - label: "Become an accredited centre"
-      url: "https://gesea.eu/accredited-gesea-centres/"
+      url: "/centres/become-a-centre/"
 
 community:
   label: "THE GESEA COMMUNITY"
