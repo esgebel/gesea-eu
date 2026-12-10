@@ -12,7 +12,7 @@ scripts: [pathways]
 scripts_cdn: []
 nav_active: /centres/
 footer_note: "Content from gesea.eu"
-brochure_url: "https://gesea.eu/wp-content/uploads/2026/09/ESGE_GESEA-Training-Centre_brochure_2026-2.pdf"
+brochure_url: "/assets/ESGE_GESEA-Training-Centre_brochure_2026-2.pdf"
 ---
 <section class="pw-sec"><div class="wrap">
   <div class="g4-text rv">
@@ -32,13 +32,13 @@ brochure_url: "https://gesea.eu/wp-content/uploads/2026/09/ESGE_GESEA-Training-C
 
 <section class="pw-sec"><div class="wrap">
   <div class="if-brochure rv">
-    <a href="{{ page.brochure_url }}" target="_blank" rel="noopener" class="if-cover"><img src="{{ '/assets/img/gesea-training-centre-brochure.webp' | relative_url }}" alt="Cover of the brochure Becoming an accredited GESEA Training Centre in Gynaecological Endoscopy"></a>
+    <a href="{{ page.brochure_url | relative_url }}" target="_blank" rel="noopener" class="if-cover"><img src="{{ '/assets/img/gesea-training-centre-brochure.webp' | relative_url }}" alt="Cover of the brochure Becoming an accredited GESEA Training Centre in Gynaecological Endoscopy"></a>
     <div>
       <h2>The full explanation</h2>
       <p>For a full explanation, please consult our <b>Becoming an accredited GESEA Training Centre in Gynaecological Endoscopy</b> brochure.</p>
       <p>For direct inquiries, interested institutions are invited to contact the ESGE Academy Central Office at <a href="mailto:info@esge.org">info@esge.org</a>.</p>
       <div class="if-acts">
-        <a class="btn solid" href="{{ page.brochure_url }}" target="_blank" rel="noopener">Read the brochure (PDF) <span class="ar">↗</span></a>
+        <a class="btn solid" href="{{ page.brochure_url | relative_url }}" target="_blank" rel="noopener">Read the brochure (PDF) <span class="ar">↗</span></a>
         <a class="btn" href="{{ '/centres/' | relative_url }}">View all GESEA Centres <span class="ar">→</span></a>
       </div>
     </div>
