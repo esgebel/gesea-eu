@@ -3,7 +3,7 @@ layout: default
 ---
 {%- comment -%}
   Simple information pages: Partners and Become an accredited GESEA Centre.
-  page.kind = partners shows the logos from _data/partners.yml; otherwise the page text is shown.
+  page.kind = partners shows the logos from _data/partners.yml; page.kind = text shows the Markdown text of the page (Terms of Use, Privacy Policy); otherwise the page's own HTML is shown.
 {%- endcomment -%}
 {% include info-style.html %}
 <main id="app">
@@ -20,6 +20,9 @@ layout: default
     </div>
   </div></section>
   {%- endfor %}
+
+  {%- elsif page.kind == "text" %}
+  <section class="pw-sec"><div class="wrap"><div class="g4-text if-legal">{{ content }}</div></div></section>
 
   {%- else %}
   {{ content }}
