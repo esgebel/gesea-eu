@@ -1,0 +1,71 @@
+---
+layout: default
+---
+{%- comment -%}
+  GESEA Training Tools. The words are in _data/training_tools.yml.
+  page.tool empty = overview page; page.tool = lastt | sutt | hystt = one tool page.
+{%- endcomment -%}
+{%- assign tt = site.data.training_tools -%}
+{% include info-style.html %}
+<main id="app">
+  {% include info-hero.html menu=tt.menu %}
+
+  {%- unless page.tool %}
+  <section class="pw-sec"><div class="wrap">
+    {% include pathways/title.html title=tt.title subtitle=tt.subtitle %}
+    <div class="g4-text rv">{% for p in tt.intro %}<p>{{ p }}</p>{% endfor %}</div>
+  </div></section>
+  <section class="pw-sec pw-tint"><div class="wrap">
+    {%- for g in tt.groups %}
+    <div class="if-group rv">
+      <h2 class="if-band">{{ g.name }}</h2>
+      <div class="if-tools">
+        {%- for k in g.tools %}{% assign t = tt.tools[k] %}
+        <a class="if-tool" href="{{ '/training-tools/' | append: k | append: '/' | relative_url }}">
+          <img src="{{ t.image | relative_url }}" alt="{{ t.image_alt }}" loading="lazy">
+          <div><h3>{{ t.name }}</h3><p>{{ t.full }}</p><span class="tlink">Exercises and videos <span class="ar">→</span></span></div>
+        </a>
+        {%- endfor %}
+      </div>
+    </div>
+    {%- endfor %}
+  </div></section>
+
+  {%- else %}{% assign t = tt.tools[page.tool] %}
+  <section class="pw-sec"><div class="wrap">
+    {% include pathways/title.html title=t.name subtitle=t.full %}
+    <div class="if-intro">
+      <div class="rv">
+        {%- capture svc %}<a href="{{ tt.services_url }}" target="_blank" rel="noopener">{{ tt.services_label }}</a>{% endcapture %}
+        {%- for p in t.text %}<p>{{ p | replace: tt.services_label, svc }}</p>{% endfor %}
+        <a class="btn solid" href="{{ t.package_url }}" target="_blank" rel="noopener">{{ t.package_label }} <span class="ar">↗</span></a>
+      </div>
+      <figure class="if-pack rv"><img src="{{ t.image | relative_url }}" alt="{{ t.image_alt }}"></figure>
+    </div>
+  </div></section>
+  <section class="pw-sec pw-tint"><div class="wrap">
+    {% include pathways/title.html title="Exercises" %}
+    <ol class="if-ex">
+      {%- for e in t.exercises %}
+      <li class="rv">
+        <div class="if-ex-body">
+          <span class="pd-num">{{ forloop.index }}</span>
+          <div>
+            <h3>{{ e.name }}</h3>
+            <span class="if-level">{{ e.level }}</span>
+            {% if e.aim %}<p>{{ e.aim }}</p>{% endif %}
+            {% if e.text %}<p>{{ e.text }}</p>{% endif %}
+            {%- if e.steps %}<h4>Procedure</h4><ul>{% for s in e.steps %}<li>{{ s }}</li>{% endfor %}</ul>{% endif %}
+            {% if e.note %}<p class="if-note">{{ e.note }}</p>{% endif %}
+          </div>
+        </div>
+        {%- if e.video %}
+        <div class="if-video"><button type="button" data-vimeo="{{ e.video }}" aria-label="Play video: {{ e.name | escape }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><span>Watch the exercise</span><small>Video on Vimeo</small></button></div>
+        {%- endif %}
+      </li>
+      {%- endfor %}
+    </ol>
+  </div></section>
+  {%- endunless %}
+</main>
+{% include info-script.html %}

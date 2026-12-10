@@ -1,0 +1,27 @@
+---
+layout: default
+---
+{%- comment -%}
+  Simple information pages: Partners and Become an accredited GESEA Centre.
+  page.kind = partners shows the logos from _data/partners.yml; otherwise the page text is shown.
+{%- endcomment -%}
+{% include info-style.html %}
+<main id="app">
+  {% include info-hero.html %}
+
+  {%- if page.kind == "partners" %}{% assign pa = site.data.partners %}
+  {%- for g in pa.groups %}
+  <section class="pw-sec{% cycle '', ' pw-tint' %}"><div class="wrap">
+    {% include pathways/title.html title=g.name subtitle=g.text %}
+    <div class="if-logos rv">
+      {%- for p in g.items %}
+      <a href="{{ p.url }}" target="_blank" rel="noopener"><img src="{{ p.logo | relative_url }}" alt="{{ p.name }}" loading="lazy"><span>{{ p.name }}</span></a>
+      {%- endfor %}
+    </div>
+  </div></section>
+  {%- endfor %}
+
+  {%- else %}
+  {{ content }}
+  {%- endif %}
+</main>
