@@ -4,6 +4,23 @@ css: centres
 permalink: /404.html
 title: "Page not found"
 ---
+<script>
+/* Old gesea.eu addresses: send visitors on to the matching new page (list in _data/redirects.yml). */
+(function () {
+  var base = {{ "" | relative_url | jsonify }}, map = {{ site.data.redirects | jsonify }},
+      centres = [{% for c in site.centres %}{{ c.slug | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}],
+      pdfs = [{% assign pdfs = site.static_files | where: "extname", ".pdf" %}{% for f in pdfs %}{{ f.name | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}];
+  base = base.replace(/\/+$/, "");
+  var p = decodeURIComponent(location.pathname);
+  if (base && p.indexOf(base) === 0) p = p.slice(base.length);
+  var key = p.toLowerCase().replace(/\/index\.html?$/, "/");
+  if (!/\.[a-z0-9]+$/.test(key) && key.slice(-1) !== "/") key += "/";
+  var to = map[key], m;
+  if (!to && (m = key.match(/^\/centres?\/([^\/]+)\/$/))) to = centres.indexOf(m[1]) > -1 ? "/centres/" + m[1] + "/" : "/centres/";
+  if (!to && (m = p.match(/^\/wp-content\/uploads\/.*\/([^\/]+\.pdf)$/i)) && pdfs.indexOf(m[1]) > -1) to = "/assets/" + m[1];
+  if (to) location.replace(/^https?:/.test(to) ? to : base + to);
+})();
+</script>
 <main id="app">
   <section class="band"><div class="in wrap">
     <h1>Page not found</h1>
