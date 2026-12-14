@@ -41,13 +41,13 @@
 .if-ex ul li+li{margin-top:6px}
 .if-note{font-size:14px!important;color:var(--deep)!important;background:var(--tint-2);border-left:3px solid #9CC7EA;padding:10px 14px;border-radius:0 10px 10px 0}
 .if-video{position:sticky;top:96px}
-.if-video button,.if-video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:14px}
-.if-video button{all:unset;box-sizing:border-box;width:100%;aspect-ratio:16/9;border-radius:14px;cursor:pointer;display:grid;place-content:center;justify-items:center;gap:6px;text-align:center;color:var(--white);background:radial-gradient(120% 120% at 20% 10%,#1C7BC8 0%,var(--blue) 45%,var(--deep) 100%);transition:filter .3s,transform .4s var(--ease)}
-.if-video button:hover{filter:brightness(1.08);transform:translateY(-1px)}
-.if-video button:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
-.if-video svg{width:56px;height:56px;padding:14px 12px 14px 16px;border-radius:50%;background:rgba(255,255,255,.16);fill:var(--white);margin-bottom:6px}
-.if-video span{font-size:15px;font-weight:600}
-.if-video small{font-size:12px;opacity:.75}
+.if-video>button,.if-video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:14px}
+.if-video>button{all:unset;box-sizing:border-box;width:100%;aspect-ratio:16/9;border-radius:14px;cursor:pointer;display:grid;place-content:center;justify-items:center;gap:6px;text-align:center;color:var(--white);background:radial-gradient(120% 120% at 20% 10%,#1C7BC8 0%,var(--blue) 45%,var(--deep) 100%);transition:filter .3s,transform .4s var(--ease)}
+.if-video>button:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.if-video>button:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
+.if-video>button svg{width:56px;height:56px;padding:14px 12px 14px 16px;border-radius:50%;background:rgba(255,255,255,.16);fill:var(--white);margin-bottom:6px}
+.if-video>button span{font-size:15px;font-weight:600}
+.if-video>button small{font-size:12px;opacity:.75}
 @media (max-width:900px){.if-ex>li{grid-template-columns:1fr}.if-video{position:static}}
 @media (max-width:520px){.if-ex-body{grid-template-columns:1fr}.if-ex-body .pd-num{width:44px;height:44px;font-size:18px}}
 
@@ -84,4 +84,11 @@
 .if-legal h3{font-size:17px!important;margin:26px 0 10px!important;color:var(--blue)}
 .if-legal li{font-size:15px;color:var(--ink-2)}
 .if-legal a{color:var(--blue);font-weight:500;text-underline-offset:3px}
+
+/* Vimeo cookie notice on the Training Tools videos */
+.if-consent{aspect-ratio:16/9;border-radius:14px;background:var(--tint-2);border:1px solid var(--card-line);display:grid;place-content:center;gap:16px;padding:22px;text-align:center}
+.if-consent p{margin:0;font-size:14.5px;line-height:1.6;color:var(--ink)}
+.if-consent b{color:var(--deep)}
+.if-consent div{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center}
+.if-consent a{font-size:13.5px;color:var(--blue);font-weight:500;text-underline-offset:3px}
 </style>

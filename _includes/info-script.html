@@ -1,15 +1,35 @@
-{%- comment -%} Training Tools: the Vimeo player only loads when the visitor clicks Play. {%- endcomment -%}
+{%- comment -%}
+  Training Tools videos. Nothing is loaded from Vimeo until the visitor agrees.
+  First click on a video: a short notice asks to accept Vimeo's cookies. After "Accept and play" the choice is
+  remembered in this browser (localStorage "geseaVimeo"), so later videos play straight away.
+{%- endcomment -%}
 <script>
 (function () {
-  document.addEventListener("click", function (e) {
-    var b = e.target.closest && e.target.closest("button[data-vimeo]");
-    if (!b) return;
+  var KEY = "geseaVimeo", policy = {{ '/cookie-policy/' | relative_url | jsonify }};
+  function ok() { try { return localStorage.getItem(KEY) === "yes"; } catch (e) { return false; } }
+  function play(box, id, title) {
     var f = document.createElement("iframe");
-    f.src = "https://player.vimeo.com/video/" + encodeURIComponent(b.getAttribute("data-vimeo")) + "?dnt=1&autoplay=1";
-    f.title = b.getAttribute("aria-label") || "Video";
+    f.src = "https://player.vimeo.com/video/" + encodeURIComponent(id) + "?dnt=1&autoplay=1";
+    f.title = title || "Video";
     f.allow = "autoplay; fullscreen; picture-in-picture";
     f.setAttribute("allowfullscreen", "");
-    b.replaceWith(f);
+    box.innerHTML = ""; box.appendChild(f);
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest("button[data-vimeo]");
+    if (b) {
+      var box = b.parentNode, id = b.getAttribute("data-vimeo"), t = b.getAttribute("aria-label");
+      if (ok()) { play(box, id, t); return; }
+      box.innerHTML = '<div class="if-consent" role="group" aria-label="Vimeo cookies">' +
+        '<p>This video is played by <b>Vimeo</b>. Vimeo may store cookies on your device when the video plays.</p>' +
+        '<div><button type="button" class="btn solid sm" data-accept>Accept and play</button>' +
+        '<a href="' + policy + '">Cookie Policy</a></div></div>';
+      box.querySelector("[data-accept]").addEventListener("click", function () {
+        try { localStorage.setItem(KEY, "yes"); } catch (err) {}
+        play(box, id, t);
+      });
+      box.querySelector("[data-accept]").focus();
+    }
   });
 })();
 </script>
