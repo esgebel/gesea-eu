@@ -1,0 +1,64 @@
+# Old gesea.eu addresses (WordPress site) and where they go on the new site.
+# Used by 404.html: when someone opens an old address that no longer exists, they are sent on automatically.
+# Left: old address. Right: new page on this site, or a full https:// address for another website.
+# Also handled automatically in 404.html:
+#   /centre/<name>/                     -> /centres/<name>/ (or /centres/ if that centre is not on the site)
+#   /wp-content/uploads/.../<file>.pdf  -> /assets/<file>.pdf when that PDF is in the assets folder
+
+"/accredited-gesea-centres/": "/centres/"
+"/approach/accredited-gesea-centres/": "/centres/"
+"/education/accredited-gesea-centres/": "/centres/"
+"/sessions/": "/centres/"
+
+"/gesea-programme/": "/pathways/"
+"/certification/gesea-programme/": "/pathways/"
+"/approach/gesea-certification-pathway/": "/pathways/"
+"/education/gesea-certification-pathway/": "/pathways/"
+"/gesea-expert-level-3-surgical-clinical-practice/": "/pathways/"
+
+"/approach/": "/#programme"
+"/approach-2/": "/#programme"
+"/education/": "/#programme"
+"/approach/getting-started/": "/#start"
+"/education/getting-started/": "/#start"
+"/certification/": "/#certification"
+"/training-tools/osp/": "/#osp"
+"/training-tools/e-knot/": "/training-tools/"
+
+"/e-learning/": "https://academy.esge.org/"
+"/e-learning/video-library/": "https://academy.esge.org/"
+"/video-library/": "https://academy.esge.org/"
+
+"/academy-hq/": "/"
+"/certification/digestt-programme/": "/"
+"/contact/": "/"
+"/gesea-portal/": "/"
+"/journal/": "/"
+"/membership/": "/"
+"/registration/": "/"
+"/request-workshop-at-location/": "/"
+
+"/gesea4eu-about-en/": "/gesea4eu/"
+"/gesea4eu-about-de/": "/gesea4eu/"
+"/gesea4eu-about-el/": "/gesea4eu/"
+"/gesea4eu-about-fr/": "/gesea4eu/"
+"/gesea4eu-about-it/": "/gesea4eu/"
+"/gesea4eu-about-nl/": "/gesea4eu/"
+"/gesea4eu-about-pt/": "/gesea4eu/"
+"/gesea4eu-about-sl/": "/gesea4eu/"
+"/gesea4eu-project-objectives/": "/gesea4eu/project-objectives/"
+"/gesea4eu-concept-and-methodology/": "/gesea4eu/concept-and-methodology/"
+"/gesea4eu-training-methodology/": "/gesea4eu/training-methodology/"
+"/gesea4eu-gesea-learning-modules/": "/gesea4eu/learning-modules/general/"
+"/gesea4eu-gesea-learning-modules-2/": "/gesea4eu/learning-modules/general/"
+"/gesea4eu-gesea-learning-modules-laparoscopy-modules/": "/gesea4eu/learning-modules/laparoscopy/"
+"/gesea4eu-gesea-learning-modules-hysteroscopy-modules/": "/gesea4eu/learning-modules/hysteroscopy/"
+"/gesea4eu-gesea-learning-modules-robotics-modules/": "/gesea4eu/learning-modules/robotics/"
+"/gesea4eu-project-update/": "/gesea4eu/project-update/"
+"/gesea4eu-project-outputs/": "/gesea4eu/project-outputs/"
+"/gesea4eu-partners-and-affiliates/": "/gesea4eu/partners/"
+"/gesea4eu-events/": "/gesea4eu/events/"
+"/gesea4eu-events-2/": "/gesea4eu/events/"
+"/gesea4eu-news/": "/gesea4eu/news/"
+"/gesea4eu-gallery/": "/gesea4eu/gallery/"
+"/geseaeu-contact-us/": "/gesea4eu/contact-us/"
